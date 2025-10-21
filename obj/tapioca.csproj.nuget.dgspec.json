@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj": {}
+    "C:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj": {}
   },
   "projects": {
-    "c:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj": {
+    "C:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj",
+        "projectUniqueName": "C:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj",
         "projectName": "tapioca",
-        "projectPath": "c:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj",
+        "projectPath": "C:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\tapioca.csproj",
         "packagesPath": "C:\\Users\\augus\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\obj\\",
+        "outputPath": "C:\\Users\\augus\\OneDrive\\Desktop\\aitype\\tapioca\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\augus\\AppData\\Roaming\\NuGet\\NuGet.Config"

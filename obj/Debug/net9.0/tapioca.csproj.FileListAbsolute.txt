@@ -94,3 +94,4 @@ c:\Users\augus\OneDrive\Desktop\aitype\tapioca\obj\Debug\net9.0\refint\tapioca.d
 c:\Users\augus\OneDrive\Desktop\aitype\tapioca\obj\Debug\net9.0\tapioca.pdb
 c:\Users\augus\OneDrive\Desktop\aitype\tapioca\obj\Debug\net9.0\tapioca.genruntimeconfig.cache
 c:\Users\augus\OneDrive\Desktop\aitype\tapioca\obj\Debug\net9.0\ref\tapioca.dll
+C:\Users\augus\OneDrive\Desktop\aitype\tapioca\obj\Debug\net9.0\tapioca.sourcelink.json
