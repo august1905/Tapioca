@@ -1,0 +1,37 @@
+
+  #typing-wrapper {
+    position: relative;
+  }
+   #typing-container {
+    font-size: 28px;
+    letter-spacing: 1px;
+    outline: none;
+    user-select: none;
+    white-space: pre-wrap;
+  }
+
+  .char {
+    color: #727272;
+    transition: color 0.1s;
+  }
+
+  .correct {
+    color: #000000;
+  }
+
+  .wrong {
+    color: #ff4b4b;
+  }
+
+  /* 🧩 CHANGED: cursor is now absolutely positioned — not inline */
+  .cursor {
+    position: absolute;       /* Makes it independent of text flow */
+    width: 2px;               /* Visual thickness of caret */
+    background: #f4d35e;
+    animation: blink 1s step-end infinite;
+    height: 1em;              /* Match text height */
+    transition: left 0.07s linear, top 0.07s linear; /* Optional smooth motion */
+  }
+  @keyframes blink {
+    50% { background: transparent; }
+  }
