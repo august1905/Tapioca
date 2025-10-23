@@ -62,12 +62,12 @@ document.addEventListener('keydown', (e) => {
     }
 
     currentIndex++;
-    updateCursor(); // 🧩 move cursor after typing
+    updateCursor(); // move cursor after typing
   } else if (e.key === 'Backspace' && currentIndex > 0) {
     currentIndex--;
     const prev = chars[currentIndex];
     prev.classList.remove('correct', 'wrong');
-    updateCursor(); // 🧩 move cursor after backspace
+    updateCursor(); // move cursor after backspace
   }
 
 });

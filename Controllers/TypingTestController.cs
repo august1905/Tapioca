@@ -13,10 +13,9 @@ public class TypingTestController : Controller
     }
     // 
     // GET: /HelloWorld/Welcome/ 
-    public IActionResult Welcome(string name, int numTimes = 1)
+    public IActionResult Welcome()
     {
-        ViewData["Message"] = "Hello " + name;
-        ViewData["NumTimes"] = numTimes;
+        
         return View();
     }
 }
