@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tapioca")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+983a73c3c797196d5f697f43d2e4ae1f7a92cab2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf41277d740f6fd9e376cddc707e07695874905a")]
 [assembly: System.Reflection.AssemblyProductAttribute("tapioca")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tapioca")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
