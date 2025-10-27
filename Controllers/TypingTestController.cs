@@ -15,7 +15,6 @@ public class TypingTestController : Controller
     // GET: /HelloWorld/Welcome/ 
     public IActionResult Welcome()
     {
-        
         return View();
     }
 }
